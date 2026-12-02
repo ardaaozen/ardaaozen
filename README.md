@@ -68,7 +68,7 @@
 <a href="https://github.com/ardaaozen/MiraKnit"><img src="https://raw.githubusercontent.com/ardaaozen/MiraKnit/14e25c0/assets/premium-cover.svg" alt="MiraKnit kapağı" width="100%"></a>
 <h3><a href="https://github.com/ardaaozen/MiraKnit">MiraKnit</a></h3>
 <p>Örgü dersleri, modern tarifler ve kişisel proje arşivi.</p>
-<p><a href="https://apps.apple.com/app/id6793510512"><img src="https://raw.githubusercontent.com/ardaaozen/ardaaozen/01c1593/assets/badges/app-store-tr.png" alt="App Store'dan indir" height="48"></a></p>
+<p><a href="https://apps.apple.com/app/id6793510512"><img src="assets/badges/app-store-tr.png" alt="App Store'dan indir" width="180" height="48"></a> <a href="https://play.google.com/store/apps/details?id=com.miraknit.app"><img src="assets/badges/google-play-tr-compact.png" alt="Google Play'den indir" width="180" height="48"></a></p>
 </td>
 </tr>
 </table>
